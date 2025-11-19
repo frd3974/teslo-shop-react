@@ -5,6 +5,7 @@
 postgres/
 
 .env
+.env.template
 
 
 # Logs
